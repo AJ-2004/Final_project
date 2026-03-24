@@ -1,0 +1,42 @@
+{
+    "mean_fixation_duration": {
+        "min": 17.67241379310345,
+        "max": 1997.0
+    },
+    "std_fixation_duration": {
+        "min": 0.0,
+        "max": 335.9378249352434
+    },
+    "fixation_count": {
+        "min": 1.0,
+        "max": 75.0
+    },
+    "total_fixation_time": {
+        "min": 837.0,
+        "max": 1997.0
+    },
+    "mean_saccade_length": {
+        "min": 0.0,
+        "max": 30.952321986589705
+    },
+    "mean_saccade_duration": {
+        "min": 0.0,
+        "max": 0.23685528292438657
+    },
+    "backward_saccade_count": {
+        "min": 347.0,
+        "max": 1088.0
+    },
+    "backward_saccade_ratio": {
+        "min": 0.24649298597194388,
+        "max": 0.5484301937207748
+    },
+    "total_reading_time": {
+        "min": 997.0,
+        "max": 1998.0
+    },
+    "fixation_to_saccade_ratio": {
+        "min": 3.2219873149424525,
+        "max": 199700000000.0
+    }
+}

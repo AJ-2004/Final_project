@@ -1,0 +1,47 @@
+/* Global Styles & Reset */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap');
+
+/* Attempting to load OpenDyslexic from a CDN, fallback to sans-serif */
+@font-face {
+  font-family: 'OpenDyslexic';
+  src: url('https://cdn.jsdelivr.net/npm/opendyslexic@2.1.0/open-dyslexic-regular.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+:root {
+  --primary-color: #2D9CDB; /* Light Blue */
+  --secondary-color: #56CCF2; /* Lighter Blue */
+  --background-color: #F0F4F8; /* Soft Gray/White */
+  --text-color: #333333; /* High contrast dark gray */
+  --white: #FFFFFF;
+  --font-main: 'OpenDyslexic', 'Outfit', sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--font-main);
+  background-color: var(--background-color);
+  color: var(--text-color);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin-top: 0;
+  font-family: var(--font-main);
+  letter-spacing: 0.5px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Accessibility Focus */
+:focus {
+  outline: 3px solid var(--primary-color);
+  outline-offset: 2px;
+}

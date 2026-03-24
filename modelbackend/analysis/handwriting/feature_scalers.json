@@ -1,0 +1,32 @@
+{
+    "stroke_width_var": {
+        "min": 0.026326027,
+        "max": 0.38614827,
+        "direction": "high_is_dyslexic"
+    },
+    "broken_strokes": {
+        "min": 105.0,
+        "max": 1047.0,
+        "direction": "high_is_dyslexic"
+    },
+    "baseline_dev": {
+        "min": 63.97270484278389,
+        "max": 76.29098288693646,
+        "direction": "high_is_dyslexic"
+    },
+    "glcm_contrast": {
+        "min": 757.03125,
+        "max": 8510.625,
+        "direction": "high_is_dyslexic"
+    },
+    "glcm_energy": {
+        "min": 0.7087167696868875,
+        "max": 0.9824210110166112,
+        "direction": "low_is_dyslexic"
+    },
+    "glcm_homogeneity": {
+        "min": 0.8691196598283764,
+        "max": 0.9883580221757452,
+        "direction": "low_is_dyslexic"
+    }
+}

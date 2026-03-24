@@ -1,0 +1,7 @@
+feature,importance
+glcm_energy,0.3362475186913403
+glcm_homogeneity,0.24237315648374003
+glcm_contrast,0.23317509426549757
+broken_strokes,0.11575832916506866
+stroke_width_var,0.051893599919680324
+baseline_dev,0.02055230147467305
